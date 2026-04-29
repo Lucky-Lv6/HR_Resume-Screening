@@ -339,7 +339,6 @@ nodes:
 
 <div align="center">
 
-**Made with ❤️ by [Your Company]**
+**Made with ❤️ by Your Company**
 
-</div>�f�eKmՋ 
- 
+</div>
